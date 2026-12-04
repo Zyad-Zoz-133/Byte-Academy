@@ -18,15 +18,22 @@
       /* Border Colors */
       --color-border: #374151;
       --color-border-hover: #22D3EE;
-
-
-
 }
 
 body{
       margin: 0;
       background-color: var(--color-bg-primary);
       font-family: sans-serif;
+      font-size: 20px;
+}
+
+p{
+      text-wrap: palaced;
+}
+
+::selection {
+      background-color: var(--color-primary-hover);
+      color: #0B1020;
 }
 
 #root {
@@ -37,4 +44,40 @@ body{
 
 main {
       flex: 1;
+      margin: 40px;
+      padding:10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+}
+
+.title{
+      color: var(--color-primary);
+      text-transform: capitalize;   
+}
+
+#courses{
+      margin: 40px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(250px, 1fr));
+      gap: 40px;
+}
+
+
+/* responsive */
+
+
+
+@media (max-width:768px){ /*Tablets*/
+      /* make the course grid responsive*/
+      #courses{
+            grid-template-columns: repeat(2, minmax(250px, 1fr));
+      }
+}
+
+@media (max-width:480px) {/*Mobiles*/
+      /* make the course grid responsive*/
+      #courses {
+            grid-template-columns: repeat(1, minmax(300px, 1fr));
+      }
 }

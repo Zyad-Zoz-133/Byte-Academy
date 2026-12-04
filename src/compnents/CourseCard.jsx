@@ -1,17 +1,23 @@
-function CourseCard() {
+import "./card.css";
+function CourseCard(courseData) {
 
-      const course = {
-            name: "ReactJS",
-            lessons: 60,
-            duration: 10,
-            lessonduration: 10 // minutes
-      };
+      
 
       return (
-            <>
-                  <p>course duration is : {course.duration}</p>
-                  <p>course lessons number is : {course.lessons}</p>
-            </>
+            <div className='courseCard'>
+                  <div className="course-Details">
+                        <span className='courseTitle'>{courseData.title}</span>
+                        <p className='cardDescription'>{courseData.description}</p>
+                        <div className="course-category">{courseData.category}</div>
+                  </div>
+                  <hr className="cardDivider" />
+                  <div className="course-meta">
+                        <span className="course-price">{courseData.price} $</span>
+                        <span className="course-time">{courseData.duration}</span>
+                  </div>
+                  <button className="btn-view-more">View more</button>
+            </div>
+           
       )
 
 }
