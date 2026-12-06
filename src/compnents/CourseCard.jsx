@@ -1,8 +1,5 @@
 import "./card.css";
 function CourseCard(courseData) {
-
-      
-
       return (
             <div className='courseCard'>
                   <div className="course-Details">
@@ -16,8 +13,7 @@ function CourseCard(courseData) {
                         <span className="course-time">{courseData.duration}</span>
                   </div>
                   <button className="btn-view-more">View more</button>
-            </div>
-           
+            </div> 
       )
 
 }
