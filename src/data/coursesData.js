@@ -50,7 +50,6 @@ const courses = [
       "Learn UI design basics and create website designs using Figma.",
     category: "UI/UX Design",
     duration: "3 Weeks",
-    price: 249,
   },
   {
     id: 7,
@@ -58,7 +57,7 @@ const courses = [
     description:
       "Learn programming basics, conditions, loops, and functions using C++.",
     category: "Programming",
-    duration: "5 Weeks",
+    // duration: "5 Weeks",
     price: 499,
   },
   {

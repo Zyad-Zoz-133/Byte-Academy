@@ -1,3 +1,5 @@
+/*============= course layout ================*/
+
 #courses {
   margin: 40px;
   display: grid;
@@ -11,7 +13,7 @@
 
 
 @media (max-width:768px) {
-
+  
   /*Tablets*/
   /* make the course grid responsive*/
   #courses {
@@ -20,7 +22,7 @@
 }
 
 @media (max-width:480px) {
-
+  
   /*Mobiles*/
   /* make the course grid responsive*/
   #courses {
@@ -28,6 +30,7 @@
   }
 }
 
+/*============= course card design ================*/
 
 .courseCard{
   padding: 25px;
