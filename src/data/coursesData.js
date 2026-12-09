@@ -6,7 +6,7 @@ const courses = [
       "Learn HTML from scratch and build the structure of modern web pages.",
     category: "Web Development",
     duration: "3 Weeks",
-    price: 299,
+    // price: 299,
   },
   {
     id: 2,
@@ -55,10 +55,10 @@ const courses = [
     id: 7,
     title: "C++ Fundamentals",
     description:
-      "Learn programming basics, conditions, loops, and functions using C++.",
+      "Learn programming basics using C++.",
     category: "Programming",
     // duration: "5 Weeks",
-    price: 499,
+    // price: 499,
   },
   {
     id: 8,
