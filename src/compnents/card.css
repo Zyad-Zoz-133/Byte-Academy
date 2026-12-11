@@ -13,7 +13,7 @@
 
 
 @media (max-width:768px) {
-  
+
   /*Tablets*/
   /* make the course grid responsive*/
   #courses {
@@ -22,7 +22,7 @@
 }
 
 @media (max-width:480px) {
-  
+
   /*Mobiles*/
   /* make the course grid responsive*/
   #courses {
@@ -32,7 +32,7 @@
 
 /*============= course card design ================*/
 
-.courseCard{
+.courseCard {
   padding: 25px;
   background-color: var(--color-bg-secondary);
   border: 2px solid var(--color-border-hover);
@@ -41,34 +41,34 @@
   flex-direction: column;
   max-width: 300px;
   min-width: 200px;
-  transition: all 0.3s ease-in ;
+  transition: all 0.3s ease-in;
   color: var(--color-text-primary);
 }
 
-.courseCard:hover{
+.courseCard:hover {
   scale: 1.02;
 }
 
-.courseCard .courseTitle{
+.courseCard .courseTitle {
   color: var(--color-primary);
   text-transform: capitalize;
   font-weight: bold;
   font-size: larger;
 }
 
-.courseCard .cardDescription{
+.courseCard .cardDescription {
   color: var(--color-text-muted);
   font-size: 18px;
 }
 
-.courseCard hr{
+.courseCard hr {
   width: 100%;
   color: #374151;
   opacity: 0.4;
 }
 
-.courseCard .course-category{
-  font-size: 16px ;
+.courseCard .course-category {
+  font-size: 16px;
   width: fit-content;
   text-transform: capitalize;
   background-color: #083344;
@@ -130,7 +130,7 @@
   font-weight: 600;
 
   cursor: pointer;
-  transition:all 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .btn-view-more:hover {
@@ -140,4 +140,97 @@
 .btn-view-more:active {
   transform: scale(0.97);
   background-color: var(--color-primary-hover);
+}
+
+/*  ================ Stats design ==================*/
+
+/* Statistics Section */
+.course-stats {
+  margin-top: 50px;
+  padding: 0 56px;
+  margin-right: auto;
+    margin-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Heading */
+.states-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.states-title h2 {
+  color: #f4f7fb;
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.states-title span {
+  color: #8fa2ba;
+  font-size: 13px;
+}
+
+/* Statistics Cards */
+.stats-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.stats-card {
+  background-color: #101e31;
+  border: 1px solid #263b55;
+  border-radius: 16px;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+
+  transition: border-color 0.3s ease;
+}
+
+.stats-card:hover {
+  border-color: #00b8d9;
+}
+
+.stats-card-title {
+  color: #8fa2ba;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+.stats-card-num {
+  color: #00b8d9;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.stats-card-detail {
+  color: #b8c7dd;
+  font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .stats-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .course-stats {
+    padding: 0 20px;
+  }
+
+  .stats-cards {
+    grid-template-columns: 1fr;
+  }
 }
