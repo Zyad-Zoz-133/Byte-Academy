@@ -157,7 +157,7 @@ h1 {
       }
 
       body {
-            padding-bottom: 65px;
+            padding-bottom: 51px;
       }
 }
 
@@ -167,6 +167,6 @@ h1 {
       border-top: 1px solid var(--color-border-hover);
       color: var(--color-text-muted);
       position: relative;
-      z-index: 999;
+      z-index: 990;
       padding: 20px;
 }
