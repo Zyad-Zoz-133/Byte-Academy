@@ -1,5 +1,12 @@
 /*============= course layout ================*/
 
+#course-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
 #courses {
   margin: 40px;
   display: grid;

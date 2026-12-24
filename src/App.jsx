@@ -1,5 +1,5 @@
 import './App.css'
-import Courses from './compnents/courses'
+import Courses_page from './compnents/courses'
 import Header from './layout/header'
 import Footer from './layout/footer'
 
@@ -10,7 +10,7 @@ function App() {
       <Header />
 
       <main>
-        <Courses />
+        <Courses_page />
       </main>
 
       <Footer />
