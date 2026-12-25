@@ -44,7 +44,7 @@ p{
 
 main {
       flex: 1;
-      margin: 40px;
+      margin: 0px;
       padding:10px;
       display: flex;
       flex-direction: column;
