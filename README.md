@@ -1,16 +1,27 @@
-
 # Byte Academy 🎓
 
-A programming courses platform built with React.
+A responsive programming courses platform built with **React**, **JavaScript**, and **CSS**. Byte Academy lets users explore available courses, search by course title, and filter courses by type.
 
 > 🚧 This project is currently under development.
 
+## ✨ Features
+
+- **Course Listing** — Display courses in a responsive card layout.
+- **Search Courses** — Find courses by title.
+- **Course Filtering** — Filter courses by type:
+  - All courses
+  - Free courses
+  - Paid courses
+- **Course Statistics** — View the total number of courses, free courses, and available categories.
+- **Reset Filters** — Clear the search and restore the default filter.
+- **Responsive Design** — Adapt the layout to desktop, tablet, and mobile screens.
+
 ## 🛠️ Built With
 
-- React
+- [React](https://react.dev/)
 - JavaScript
 - CSS
-- Vite
+- [Vite](https://vite.dev/)
 
 ## 🚀 Getting Started
 
@@ -53,6 +64,22 @@ Open the local URL displayed in your terminal, usually:
 
 ```text
 http://localhost:5173/
+```
+
+## 📁 Project Structure
+
+The application is organized into reusable React components and a separate data file for course information.
+
+```text
+src/
+├── components/
+│   ├── CourseCard.jsx
+│   ├── Filter.jsx
+│   ├── States.jsx
+│   └── Courses_page.jsx
+├── data/
+│   └── coursesData.js
+└── ...
 ```
 
 ## 👨‍💻 Author
