@@ -54,8 +54,7 @@ const courses = [
   {
     id: 7,
     title: "C++ Fundamentals",
-    description:
-      "Learn programming basics using C++.",
+    description: "Learn programming basics using C++.",
     category: "Programming",
     // duration: "5 Weeks",
     // price: 499,
@@ -67,6 +66,78 @@ const courses = [
     category: "Databases",
     duration: "4 Weeks",
     price: 399,
+  },
+  {
+    id: 9,
+    title: "Responsive Web Design",
+    description:
+      "Learn how to build websites that adapt to different screen sizes using CSS.",
+    category: "Web Development",
+    duration: "3 Weeks",
+    price: 0,
+  },
+  {
+    id: 10,
+    title: "JavaScript DOM Manipulation",
+    description:
+      "Learn how to select, update, and interact with HTML elements using JavaScript.",
+    category: "Programming",
+    duration: "2 Weeks",
+    price: 0,
+  },
+  {
+    id: 11,
+    title: "Bootstrap 5",
+    description:
+      "Build responsive interfaces faster using Bootstrap's grid system and components.",
+    category: "Front-End Development",
+    duration: "2 Weeks",
+    price: 149,
+  },
+  {
+    id: 12,
+    title: "React Hooks",
+    description:
+      "Understand useState, useEffect, and other essential React Hooks.",
+    category: "Front-End Development",
+    duration: "3 Weeks",
+    price: 249,
+  },
+  {
+    id: 13,
+    title: "TypeScript Basics",
+    description:
+      "Add static typing to JavaScript and write more reliable applications.",
+    category: "Programming",
+    duration: "3 Weeks",
+    price: 299,
+  },
+  {
+    id: 14,
+    title: "Python for Beginners",
+    description:
+      "Start programming with Python and practice variables, conditions, loops, and functions.",
+    category: "Programming",
+    duration: "4 Weeks",
+    price: 0,
+  },
+  {
+    id: 15,
+    title: "Data Structures & Algorithms",
+    description:
+      "Explore common data structures and learn the basics of algorithmic problem solving.",
+    category: "Computer Science",
+    duration: "6 Weeks",
+    price: 499,
+  },
+  {
+    id: 16,
+    title: "Working with APIs",
+    description:
+      "Learn the basics of HTTP requests, JSON, and using APIs in front-end applications.",
+    category: "Web Development",
+    duration: "2 Weeks",
+    price: 0,
   },
 ];
 
