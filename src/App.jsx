@@ -12,8 +12,10 @@ function App() {
 
       <main>
         <Routes>
+          <Route path="/" element={<Courses_page />} />
           <Route path="/courses" element={<Courses_page />} />
-          <Route path="/courses" element={<Courses_page />} />
+          <Route path="/about" element={<Courses_page />} />
+          <Route path="/contact" element={<Courses_page />} />
           <Route path="/*" element={<NotFound />} />
         </Routes>
       </main>
