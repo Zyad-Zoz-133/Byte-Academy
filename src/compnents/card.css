@@ -387,13 +387,13 @@
   transition: all 0.25s ease;
 }
 
-.reset-filter-btn:hover {
+.reset-filter-btn:not(:disabled):hover {
   filter: brightness(1.15);
   box-shadow: 0 0 12px rgba(34, 211, 238, 0.2);
   transform: translateY(-2px);
 }
 
-.btn-view-more:active,.reset-filter-btn:active {
+.btn-view-more:not(:disabled):active,.reset-filter-btn:not(:disabled):active {
   transform: scale(0.96);
   filter: brightness(0.95);
 }

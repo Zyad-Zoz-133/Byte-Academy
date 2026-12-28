@@ -3,7 +3,7 @@ export const applyFilters = (courses, searchValue, typeValue) => {
     course.title.toLowerCase().includes(searchValue.toLowerCase()),
   );
 
-  const filteredCoursesFromSelect = filteredCoursesFromSearch.filter(
+  const allfilterdcourses = filteredCoursesFromSearch.filter(
     (course) => {
       if (typeValue === "free") {
         return (course.price ?? 0) === 0;
@@ -17,5 +17,5 @@ export const applyFilters = (courses, searchValue, typeValue) => {
     },
   );
 
-  return filteredCoursesFromSelect;
+  return allfilterdcourses;
 };

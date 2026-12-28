@@ -60,3 +60,9 @@ main {
       font-weight: 700;
       color: var(--color-text-muted);
 }
+
+button:disabled {
+      background-color: gray;
+      cursor: not-allowed;
+      opacity: 0.3;
+}
