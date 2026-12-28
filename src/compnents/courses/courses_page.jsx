@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import courses from '../data/coursesData'
+import courses from '../../data/coursesData'
 import CourseCard from './CourseCard';
 import States from './States';
 import Filter from './filter';

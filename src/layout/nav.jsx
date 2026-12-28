@@ -1,14 +1,9 @@
 import './layout.css';
-
+import { Link } from 'react-router';
 function Nav() {
       return (
             <nav className="navigation">
-                  <ul>
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">Courses</a></li>
-                        <li><a href="#">About</a></li>
-                        <li><a href="#">Contact</a></li>
-                  </ul>
+                  <Link to="/courses">Courses</Link>
             </nav>
       );
 }

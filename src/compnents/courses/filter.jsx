@@ -1,6 +1,6 @@
 import "./card.css";
 import { useState } from "react";
-import { applyFilters } from "../utils/courseFillter";
+import { applyFilters } from "../../utils/courseFillter";
 export default function Filter({ courses, setfiltercoursetothecoursepage }) {
   const [search, setSearch] = useState("");
   const [courseType, setCourseType] = useState("all");
