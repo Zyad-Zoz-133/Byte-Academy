@@ -16,38 +16,52 @@
 #courses {
   width: 100%;
   box-sizing: border-box;
-
   margin: 40px 0;
 
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 40px;
+  columns: 3;
+  column-gap: 40px;
 }
 
 /* Responsive */
 @media (max-width: 768px) {
   #courses {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    columns: 2;
   }
 }
 
 @media (max-width: 480px) {
   #courses {
-    grid-template-columns: 1fr;
+    columns: 1;
   }
 }
 
+
+/*========== Empty State ===============*/
+
+.empty-filterdlist{
+  align-self: center;
+  justify-self: center;
+}
+
 /*============= course card design ================*/
+
+.courseCard {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  box-sizing: border-box;
+
+  break-inside: avoid;
+  margin-bottom: 40px;
+}
 
 .courseCard {
   padding: 25px;
   background-color: var(--color-bg-secondary);
   border: 2px solid var(--color-border-hover);
   border-radius: 14px;
-  display: flex;
-  flex-direction: column;
-  max-width: 300px;
-  min-width: 200px;
+  height: fit-content;
   transition: all 0.3s ease-in;
   color: var(--color-text-primary);
 }

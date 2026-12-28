@@ -56,3 +56,7 @@ main {
       text-transform: capitalize;   
 }
 
+.empty-mess {
+      font-weight: 700;
+      color: var(--color-text-muted);
+}
