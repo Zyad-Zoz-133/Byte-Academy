@@ -3,7 +3,7 @@ import courses from '../../data/coursesData'
 import CourseCard from './CourseCard';
 import States from './States';
 import Filter from './filter';
-import Empty from './emptyState';
+import Empty from '../emptyState';
 export default function Courses_page() {
 
   const [filterdArray, setFilterdArray] = useState(courses);

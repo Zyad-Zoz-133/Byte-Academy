@@ -1,9 +1,14 @@
 import './layout.css';
-import { Link } from 'react-router';
+import { NavLink } from 'react-router';
 function Nav() {
       return (
             <nav className="navigation">
-                  <Link to="/courses">Courses</Link>
+                  <ul>
+                        <NavLink to="/">Home</NavLink>
+                        <NavLink to="/courses">Courses</NavLink>
+                        <NavLink to="/??">About</NavLink>
+                        <NavLink to="/">Contact</NavLink>
+                  </ul>
             </nav>
       );
 }
