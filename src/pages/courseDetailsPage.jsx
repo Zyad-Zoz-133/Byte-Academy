@@ -1,6 +1,6 @@
 import { useParams, Link } from "react-router";
 import courses from '../data/coursesData'
-import "./CourseDetailsPage.css";
+import "./courseDetailsPage.css";
 
 export default function CourseDetailsPage() {
   const { id } = useParams();
