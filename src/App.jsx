@@ -1,26 +1,31 @@
 import './App.css'
-import Courses_page from './compnents/courses/courses_page'
-import Header from './layout/header'
-import Footer from './layout/footer'
-import NotFound from './pages/Notfound'
+
 import { Routes, Route } from "react-router";
+
+import Courses_page from './compnents/courses/courses_page';
+import MasterLaout from './layout/MasterLaout';
+import NotFound from './pages/Notfound';
+import SimpleLayout from './layout/SimpleLayout';
+import CourseDetailsPage from './pages/courseDetailsPage';
+
 function App() {
 
   return (
     <>
-      <Header />
-
-      <main>
         <Routes>
-          <Route path="/" element={<Courses_page />} />
-          <Route path="/courses" element={<Courses_page />} />
-          <Route path="/about" element={<Courses_page />} />
-          <Route path="/contact" element={<Courses_page />} />
-          <Route path="/*" element={<NotFound />} />
-        </Routes>
-      </main>
+          <Route element={<MasterLaout/>}>
+            <Route path="/" element={<Courses_page />} />
+            <Route path="/courses" element={<Courses_page />} />
+            <Route path="/about" element={<Courses_page />} />
+            <Route path="/contact" element={<Courses_page />} />
+            <Route path="/courses/:id" element={<CourseDetailsPage />} />
+          </Route>
 
-      <Footer />
+          <Route element={<SimpleLayout/>}>
+            <Route path="/*" element={<NotFound />} />
+          </Route>
+        </Routes>
+
     </>
   )
 }

@@ -137,7 +137,10 @@
 }
 
 .btn-view-more {
+  display: block;
   width: 100%;
+  box-sizing: border-box;
+
   padding: 10px 14px;
   margin-top: 12px;
 
@@ -149,20 +152,28 @@
 
   font-size: 13px;
   font-weight: 600;
+  font-family: inherit;
+
+  text-align: center;
+  text-decoration: none;
 
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
 .btn-view-more:hover {
   background-color: var(--color-primary-hover);
+  text-decoration: none;
 }
 
 .btn-view-more:active {
   transform: scale(0.97);
-  background-color: var(--color-primary-hover);
 }
 
+.btn-view-more:focus-visible {
+  outline: 2px solid var(--color-primary-hover);
+  outline-offset: 3px;
+}
 /*  ================ Stats design ==================*/
 
 /* Statistics Section */
