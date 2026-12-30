@@ -6,7 +6,11 @@ export default function CourseDetailsPage() {
   const { id } = useParams();
 
   const course = courses.find((item) => item.id === Number(id));
+  const courseIndex = courses.findIndex((item) => item.id === Number(id));
 
+  
+  
+  
   if (!course) {
     return (
       <div className="course-not-found">
@@ -23,6 +27,9 @@ export default function CourseDetailsPage() {
       </div>
     );
   }
+  
+  const  NextCourseID = courses[courseIndex+1];
+  const  prevCourseID = courses[courseIndex-1];
 
   return (
     <main className="course-details">
@@ -134,6 +141,26 @@ export default function CourseDetailsPage() {
         <h2>Who Is This Course For?</h2>
         <p>{course.suitableFor}</p>
       </section>
+
+      <div className="course-navigation">
+
+        {prevCourseID ? (
+          <Link to={`/courses/${prevCourseID.id}`} className="prev-course">
+            ← {prevCourseID.title.split(" ")[0]}...
+          </Link>
+        ) : (
+          <span></span>
+        )}
+
+        {NextCourseID ? (
+          <Link to={`/courses/${NextCourseID.id}`} className="next-course">
+            {NextCourseID.title.split(" ")[0]}... →
+          </Link>
+        ) : (
+          <span></span>
+        )}
+
+      </div>
 
     </main>
   );
